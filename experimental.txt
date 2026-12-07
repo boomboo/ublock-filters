@@ -3,7 +3,7 @@
 ! Expires: 1 day
 ! Description: Experimental filters
 ! License: https://github.com/uBlockOrigin/uAssets/blob/master/LICENSE
-! Homepage: https://github.com/uBlockOrigin/uAssets
+! Homepage: https://github.com/boomboo/ublock-filters/blob/main/experimental.txt
 ! Forums: https://github.com/uBlockOrigin/uAssets/issues
 
 ! fake buffering on the initial load
